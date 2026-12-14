@@ -1,0 +1,6 @@
+{
+  "name": "FoodLens AI",
+  "description": "AI Food Label & Ingredient Analyzer — Scan It. Understand It. Choose Smarter.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
